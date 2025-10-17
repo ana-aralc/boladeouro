@@ -1,0 +1,70 @@
+body {
+    background-image: url(https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/05/Bola-de-Ouro-e1747688713691.jpeg?w=1200&h=900&crop=0);
+    background-size: cover;
+}
+
+h1 {
+    color: aliceblue;
+    text-align: center;
+}
+
+nav {
+    background-color: rgba(0, 0, 0, 0.5);
+    color: aliceblue;
+    width: 50%;
+    font-size: 30px;
+    display: block;
+    justify-content: center;
+    margin-left: 30%;
+
+}
+
+a {
+    color: aliceblue;
+    text-decoration: none;
+}
+
+a:hover {
+    color: red;
+}
+
+img {
+    image-rendering: url(https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/05/Bola-de-Ouro-e1747688713691.jpeg?w=1200&h=900&crop=0);
+}
+
+@media only screen and (max-width:600px) {
+
+    body {
+        background-image: url("OusmaneDembélé.jpg");
+        background-size: 100% fixed;
+        background-attachment: fixed;
+    }
+
+    h1 {
+        font-size: 27px;
+
+    }
+
+    nav {
+        color: aliceblue;
+        width: 90%;
+        font-size: 27px;
+        margin-left: 7%;
+
+    }
+
+    ul {
+        list-style: none;
+        padding-left: 0;
+        font-size: 80%;
+    }
+
+    a {
+        color: aliceblue;
+        text-decoration: none;
+    }
+
+    a:hover {
+        color: red;
+    }
+}
